@@ -6,6 +6,22 @@ Todos los asegurados y las pólizas que corresponden a cada uno.
 
 **GET asegurado/{id}**
 
+{ "@id":1,
+  "id":1,
+  "nombre":"xxx xxxx",
+  "direccion":"xxx 432",
+  "edad":34,
+  "polizas":[
+    { "@id":1,
+      "id":1,
+      "sumaAsegurada":500000,
+      "pago":"Debito",
+      "cobertura":{"id":1,"rama":"VIDA","nombre":"Vida Total"},
+      "beneficiarios":[]
+     }
+   ]
+}
+
 El asegurado segun el id indicado y sus polizas.
 
 **POST asegurado/add**
