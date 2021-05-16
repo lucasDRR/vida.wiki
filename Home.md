@@ -2,28 +2,18 @@ Vida es una API Rest para seguros de personas ( vida, accidentes y retiro)
 
 ## URLs
 
-## Entidad Poliza
+### Entidad Asegurado
 
-**GET  poliza**
+Posee los datos personales del asegurado y una lista con las pólizas que tiene contradas. Se puede agregar nuevos asegurados y nuevas pólizas a un asegurado. 
 
-Retorna todas las pólizas sin indicar el asegurado al que corresponde.
+### Entidad Poliza
 
-**GET poliza/{id}**
+Posee el tipo de Cobertura, datos basicos de la poliza y una lista con los beneficiarios (opcional). 
 
-Retorna la póliza con el id indicado
+### Entidad Beneficiario
 
-**GET poliza/aseg**
+Datos básicos del beneficiario. Todas las operaciones CRUD disponibles. Como agregar a la Poliza aún en desarrolo.
 
-Todas las pólizas de un asegurado, el Asegurado se pasa como parámetro en el body.
+### Entidad Cobertura
 
-**POST poliza/add**
-
-Guarda una póliza asociandola a un asegurado. 
-
-**DELETE poliza/{id}/del**
-
-Elimina la póliza con el id indicado. 
-
-**DELETE poliza/del**
-
-Elimina la póliza según la Poliza pasada como parámetro en el body.
+Coberturas Disponibles para las pólizas. Pensada para un usuario de tipo administrador que puede realizar todas las operaciones CRUD sobre las cobreturas, y otro tipo de consultas mas complejas ( a desarrollar) . 
