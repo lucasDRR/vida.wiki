@@ -38,8 +38,54 @@ Ejemplo de consulta:
 
 **POST cobertura/add**
 
+Agregar una nueva cobertura, una cobertura incluye una rama y un nombre comercial.
+
+Ejemplo de parámetro esperado:
+
+```json
+{
+    "rama": "RETIRO",
+    "nombre": "Retiro Joven"
+}
+```
+Respuesta: 
+
+```json
+{
+    "id": 7,
+    "rama": "RETIRO",
+    "nombre": "Retiro Joven"
+}
+```
+
+
 **PUT cobertura/{id}/update**
+
+Modificar la rama o el nombre de una cobertura, retorna el objeto con los datos modificados. Espera un parámetro en el body con la siguiente estructura: 
+
+```json
+{
+    "id": 7,
+    "rama": "RETIRO",
+    "nombre": "Retiro Joven"
+}
+```
+También se espera el *id* de la cobertura a modificar en la URL.
+
 
 **DELETE cobertura/{id}/del**
 
+Borra la cobertura que tiene el *id* indicado en la URL. Utilizar si antes se recuperaron las coberturas existentes.
+
 **DELETE cobertura/delCover**
+
+Borra la cobertura en base a el parámetro pasado en el body. 
+
+Ejemplo de parámetro esperado: 
+
+```json
+{
+    "id": 1,
+    "rama": "VIDA",
+    "nombre": "Vida Temporal"
+}
