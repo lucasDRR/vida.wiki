@@ -63,6 +63,23 @@ Ejemplo del parámetro esperado:
     }
 }
 ```
+Respuesta:
+
+```json
+{
+    "@id": 1,
+    "id": 5,
+    "sumaAsegurada": 100000,
+    "pago": "Debito",
+    "cobertura": {
+        "id": 6,
+        "rama": null,
+        "nombre": null
+    },
+    "beneficiarios": null
+}
+```
+Los **null** solo se muestran en la respuesta, en la base de datos se guardan los valores correspondientes. Para ver los valores reales hacer un consulta nueva (GET).
 
 **DELETE poliza/{id}/del**
 
