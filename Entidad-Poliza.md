@@ -47,7 +47,22 @@ Respuesta:
 
 **POST poliza/add**
 
-Guarda una póliza asociandola a un asegurado. 
+Guarda una póliza asociandola a un asegurado. Se recomienda obtener antes las cobreturas y el asegurado al cual asociar la póliza.
+
+Ejemplo del parámetro esperado:
+
+```json
+{
+    "sumaAsegurada": 100000,
+    "pago": "Debito",
+    "cobertura": {
+            "id": 6
+    },
+    "asegurado": {
+        "id": 1
+    }
+}
+```
 
 **DELETE poliza/{id}/del**
 
