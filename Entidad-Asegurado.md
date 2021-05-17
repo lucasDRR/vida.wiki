@@ -8,14 +8,16 @@ Todos los asegurados y las pólizas que corresponden a cada uno.
 
 El asegurado con el id indicado y una lista con las pólizas que posee.
 
-```
-{ "@id":1,
+```json
+{ 
+  "@id":1,
   "id":1,
   "nombre":"xxx xxxx",
   "direccion":"xxx 432",
   "edad":34,
   "polizas":[
-    { "@id":1,
+    { 
+      "@id":1,
       "id":1,
       "sumaAsegurada":500000,
       "pago":"Debito",
