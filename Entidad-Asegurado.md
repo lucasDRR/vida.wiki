@@ -31,14 +31,14 @@ El asegurado con el id indicado y una lista con las pólizas que posee.
 
 **POST asegurado/add**
 
-Agregar un asegurado, puede tener pólizas asociadas ( **no** recomendado ).
+Agregar un asegurado, puede tener pólizas asociadas ( *no recomendado* ).
 
 Ejemplo de parámetro que recibe desde el cliente.
 
 ```json
 {
-   "nombre": "Rocio Rosales",
-   "direccion": "JJJ 101",
+   "nombre": "xxxxx xxxxxx",
+   "direccion": "xxx 101",
    "edad": "40"
 }
 ```
