@@ -16,6 +16,35 @@ Retorna la póliza con el id indicado
 
 Todas las pólizas de un asegurado, el Asegurado se pasa como parámetro en el body.
 
+Ejemplo del parámetro esperado:
+
+```json
+{
+    "id": 1,
+    "nombre": "xxxxx xxxx",
+    "direccion": "xxxx 432",
+    "edad": 34
+}
+```
+Respuesta:
+
+```json
+[
+    {
+        "@id": 1,
+        "id": 1,
+        "sumaAsegurada": 500000,
+        "pago": "Debito",
+        "cobertura": {
+            "id": 1,
+            "rama": "VIDA",
+            "nombre": "Vida Total"
+        },
+        "beneficiarios": []
+    }
+]
+```
+
 **POST poliza/add**
 
 Guarda una póliza asociandola a un asegurado. 
