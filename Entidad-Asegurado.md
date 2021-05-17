@@ -33,7 +33,7 @@ El asegurado con el id indicado y una lista con las pólizas que posee.
 
 Agregar un asegurado, puede tener pólizas asociadas ( *no recomendado* ).
 
-Ejemplo de parámetro que recibe desde el cliente.
+Ejemplo de parámetro que recibe desde el cliente:
 
 ```json
 {
@@ -43,7 +43,7 @@ Ejemplo de parámetro que recibe desde el cliente.
 }
 ```
 	
-**DELETE asegurado/{id}/update**
+**PUT asegurado/{id}/update**
 
 Modifica los datos de un asegurado, no utilizar para modificar las pólizas.
 
