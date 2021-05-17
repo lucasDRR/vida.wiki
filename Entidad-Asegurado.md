@@ -5,7 +5,7 @@
 Todos los asegurados y las pólizas que corresponden a cada uno.
 
 **GET asegurado/{id}**
-
+`
 { "@id":1,
   "id":1,
   "nombre":"xxx xxxx",
@@ -20,7 +20,7 @@ Todos los asegurados y las pólizas que corresponden a cada uno.
       "beneficiarios":[]
      }
    ]
-}
+}`
 
 El asegurado segun el id indicado y sus polizas.
 
