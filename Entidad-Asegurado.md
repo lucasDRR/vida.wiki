@@ -5,8 +5,8 @@
 Todos los asegurados y las pólizas que corresponden a cada uno.
 
 **GET asegurado/{id}**
-`
-{ "@id":1,
+
+`{ "@id":1,
   "id":1,
   "nombre":"xxx xxxx",
   "direccion":"xxx 432",
