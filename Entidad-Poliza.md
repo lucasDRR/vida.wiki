@@ -45,6 +45,31 @@ Respuesta:
 ]
 ```
 
+**GET poliza/asegurado**
+
+Retorna una lista con la información básica de cada póliza de un asegurado, espera como parametro un objeto Asegurado ( solo el id debe ser válido ). en la respuesta no incluye el tipo de cobertura y la lista de beneficiarios. 
+
+```json
+[
+    {
+        "sumaAsegurada": 500000,
+        "pago": "debito",
+        "inicioVigencia": "2020-03-12",
+        "cuota": 500.0,
+        "id": 1
+    },
+    {
+        "sumaAsegurada": 1000000,
+        "pago": "debito",
+        "inicioVigencia": "2020-04-12",
+        "cuota": 600.0,
+        "id": 4
+    }
+]
+```
+
+
+
 **POST poliza/add**
 
 Guarda una póliza asociandola a un asegurado. Se recomienda obtener antes las cobreturas y el asegurado al cual asociar la póliza.
