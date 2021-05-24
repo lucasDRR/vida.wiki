@@ -14,9 +14,9 @@ Retorna la póliza con el id indicado
 
 **GET poliza/aseg**
 
-Todas las pólizas de un asegurado, el Asegurado se pasa como parámetro en el body.
+Todas las pólizas de un asegurado, el Asegurado se pasa como parámetro en el body (solo es necesario que este el *id* pero si esta completo también funciona correctamente.
 
-Ejemplo del parámetro esperado:
+Ejemplo de parámetro esperado desde el cliente:
 
 ```json
 {
@@ -47,7 +47,7 @@ Respuesta:
 
 **GET poliza/asegurado**
 
-Retorna una lista con la información básica de cada póliza de un asegurado, espera como parametro un objeto Asegurado ( solo el id debe ser válido ). En la respuesta no la lista de beneficiarios y solo trae el nombre de la cobertura. 
+Retorna una lista con la información básica de cada póliza de un asegurado, espera como parametro un objeto Asegurado ( solo el id debe ser válido ). En la respuesta no está la lista de beneficiarios y solo trae el nombre de la cobertura. 
 
 ```json
 [
@@ -78,9 +78,9 @@ Retorna una lista con la información básica de cada póliza de un asegurado, e
 
 **POST poliza/add**
 
-Guarda una póliza asociandola a un asegurado. Se recomienda obtener antes las cobreturas y el asegurado al cual asociar la póliza.
+Guarda una póliza asociandola a un asegurado. Se recomienda obtener antes las cobreturas disponible y el asegurado al cual se quiere asociar la nueva póliza.
 
-Ejemplo del parámetro esperado:
+Ejemplo de parámetro esperado:
 
 ```json
 {
@@ -118,8 +118,8 @@ Los **null** solo se muestran en la respuesta, en la base de datos se guardan lo
 
 **DELETE poliza/{id}/del**
 
-Elimina la póliza con el id indicado. 
+Elimina la póliza con el id indicado, también se eliminan los beneficiarios asociados a la poliza. 
 
 **DELETE poliza/del**
 
-Elimina la póliza según la Poliza pasada como parámetro en el body.
+Elimina la póliza y los beneficiarios de la misma. Se pasa la Poliza que se desea borrar como parámetro desde el cliente. 
