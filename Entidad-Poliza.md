@@ -47,18 +47,24 @@ Respuesta:
 
 **GET poliza/asegurado**
 
-Retorna una lista con la información básica de cada póliza de un asegurado, espera como parametro un objeto Asegurado ( solo el id debe ser válido ). en la respuesta no incluye el tipo de cobertura y la lista de beneficiarios. 
+Retorna una lista con la información básica de cada póliza de un asegurado, espera como parametro un objeto Asegurado ( solo el id debe ser válido ). En la respuesta no la lista de beneficiarios y solo trae el nombre de la cobertura. 
 
 ```json
 [
     {
-        "sumaAsegurada": 500000,
+        "cobertura": {
+            "nombre": "Vida Ahorro"
+        },
+        "sumaAsegurada": 900000,
         "pago": "debito",
-        "inicioVigencia": "2020-03-12",
+        "inicioVigencia": "2018-03-12",
         "cuota": 500.0,
-        "id": 1
+        "id": 2
     },
     {
+        "cobertura": {
+            "nombre": "Deportistas"
+        },
         "sumaAsegurada": 1000000,
         "pago": "debito",
         "inicioVigencia": "2020-04-12",
@@ -78,10 +84,12 @@ Ejemplo del parámetro esperado:
 
 ```json
 {
-    "sumaAsegurada": 100000,
-    "pago": "Debito",
+    "sumaAsegurada": 980000,
+    "pago": "debito",
+    "inicioVigencia": "2020-03-12",
+    "cuota": 480.0,
     "cobertura": {
-            "id": 6
+        "id": 6
     },
     "asegurado": {
         "id": 1
@@ -93,9 +101,11 @@ Respuesta:
 ```json
 {
     "@id": 1,
-    "id": 5,
-    "sumaAsegurada": 100000,
-    "pago": "Debito",
+    "id": 6,
+    "sumaAsegurada": 980000,
+    "pago": "debito",
+    "inicioVigencia": "2020-03-12",
+    "cuota": 480.0,
     "cobertura": {
         "id": 6,
         "rama": null,
